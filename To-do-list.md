@@ -1,7 +1,8 @@
-# To do list for dinner dating front-end pages
-1. reply comments
+<h1>To do list for dinner dating front-end pages</h1>
+
+1. reply comments(done)
 2. register
-3. login
+3. login(done)
 4. 配對結果
 5. 配對細節
 6. 配對歷史
