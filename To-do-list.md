@@ -4,5 +4,5 @@
 2. register(done)
 3. login(done)
 4. 配對結果
-5. 配對細節
+5. 配對歷史
 6. 配對成功
